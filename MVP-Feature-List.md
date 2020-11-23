@@ -12,14 +12,24 @@ Minimum Viable Product Feature List
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in (creating chirps & likes)
 
-Books
-Bookshelves
-Reviews
-Read Status (will read, have read, etc.)
-Bonus: Search across multiple models
-Bonus: Tags
+## 3. (Books)
 
-## 3. Production README
+
+## 4. (Bookshelves)
+
+
+## 5. Reviews
+
+
+## 6. (Read Status) (will read, have read, etc.)
+
+
+## 7. Bonus: Search across multiple models
+
+
+## 8. Bonus: Tags
+
+## 9. Production README
 
 - Brief explanation of what the app is and does
 - How to start development environment
