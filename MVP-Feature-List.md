@@ -10,22 +10,31 @@ Minimum Viable Product Feature List
 
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
-- Users can't use certain features without logging in (creating chirps & likes)
+- Users can't use certain features without logging in
+- users can search movies without logging in
 
-## 3. (Books)
+## 3. (My Movies)
 
+- This will be a page where users can see all of the movies they've added to their watchlist.
+- Users will be able to access movie information (description, rating, genre, etc). Each movie 
+  will have its own page.
+- 
 
-## 4. (Bookshelves)
+## 4. (Watchlist)
+
+- keeps track of the watch status of the movie for each user.
+- users can view what they've watched
+- users can add/delete/update movies on their watchlist
 
 
 ## 5. Reviews
 
-
-## 6. (Read Status) (will read, have read, etc.)
+- user will be able to review movies in detail.
+- users will be able to review with a star rating.
+- users will be able to search for a movie and receive reviews for that movie. 
 
 
 ## 7. Bonus: Search across multiple models
-
 
 ## 8. Bonus: Tags
 
