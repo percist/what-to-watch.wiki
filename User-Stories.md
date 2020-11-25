@@ -1,11 +1,10 @@
-This will be our User Stories
+## Login
 
-User Story 1: Login
-As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
+As a **user**, I want to be able to login to the website via a form, so that I can access my private information.
 
-## Questions for Developing Acceptance Criteria
+# Questions for Developing Acceptance Criteria
 
-Will the user enter a username or an email address to login?
+- Will the user enter a username or an email address to login?
 User will login via email and password
 
 What routes should we use for login?
