@@ -15,23 +15,29 @@ Minimum Viable Product Feature List
 
 ## 3. (My Movies)
 
-- This will be a page where users can see all of the movies they've added to their watchlist.
-- Users will be able to access movie information (description, rating, genre, etc). Each movie 
-  will have its own page.
-- 
+- There will be a page where logged-in users can see all of the movies they've added to their watchlists.
+- All users will be able to search for movies by movie information (description, rating, genre, etc). 
+- Each movie will have its own page.
+- Will have a section of suggested (newly added) movies.
 
-## 4. (Watchlist)
+## 4. (Watchlist) logged-in users only
 
-- keeps track of the watch status of the movie for each user.
-- users can view what they've watched
+- users can update the watch status from 'want to watch' to 'have watched'
+- users can view what they've watched and what they want to watch
 - users can add/delete/update movies on their watchlist
-
+- users can search for movies [in their watchlist] by criteria.
 
 ## 5. Reviews
 
 - user will be able to review movies in detail.
+- user will be able to edit their own in-detail movie reviews
 - users will be able to review with a star rating.
 - users will be able to search for a movie and receive reviews for that movie. 
+- users will be able to search for a movie by star rating.
+- each movie will have a star rating that is an aggregate of all user star ratings.
+- [each movie will display how many users gave 1, 2, 3, 4, or 5 starts]
+- each movie page will display all in-detail movie reviews.
+
 
 
 ## 7. Bonus: Search across multiple models
