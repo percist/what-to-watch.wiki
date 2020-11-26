@@ -113,7 +113,7 @@ Given that I am a logged-in user,
 ## Edit our Watchlist
 Given that I am a logged-in user,
 
-Edit the movies in our Watchlist so that I can remove, or change the status of a movie in my Watchlist so that the Watchlist is adaptable and feels responsive. 
+- Edit the movies in my Watchlist so that I can remove, or change the status of a movie in my Watchlist so that the Watchlist is adaptable and feels responsive. 
 
 ...Questions and Acceptance Criteria
 
