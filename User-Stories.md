@@ -108,15 +108,50 @@ Given that I am a logged-in user,
 - Add movies to my watchlist so that I can remember what I want to watch or what I have already watched.
 - When I want to view my have-watched and want-to-watch watchlists, then I will click on the Watchlist links in a navbar/sidebar
 
+...Questions and Acceptance Criteria
 
-## 
+## Edit our Watchlist
+Given that I am a logged-in user,
+
+Edit the movies in our Watchlist so that I can remove, or change the status of a movie in my Watchlist so that the Watchlist is adaptable and feels responsive. 
+
+...Questions and Acceptance Criteria
+
+## Review a Movie
+given that I am a logged-in user,
+
+- leave a review for a movie that I have seen, so that I can let other users know how I felt about the movie
+
+...Questions and Acceptance Criteria
+
+## Update a review
+
+given that I am a logged-in user,
+ 
+- edit an already written review so that I can amend spelling errors and extend upon what I have already written.
+
+...Questions and Acceptance Criteria
+
+## Delete a review
+
+given that I am a logged-in user,
+ 
+- remove a review I have written so that I can reserve the right to change my mind, or if i have written the review in the wrong place
+
+...Questions and Acceptance Criteria
+
+## Rate a Movie
+given that I am a logged-in user,
+
+- Rate a movie using a 1 - 5 star based system, so that I can influence the the movie's overall rating and affect it's current standing.
+
+...Questions and Acceptance Criteria
 
 When a user first logs in what is their logged-in user homepage?
 
---add movie
---update review
---edit
---
+
+
+
 
 
 
