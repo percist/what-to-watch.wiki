@@ -7,25 +7,25 @@ As a **user**, I want to be able to login to the website via a form, so that I c
 - Will the user enter a username or an email address to login?
 User will login via email and password
 
-What routes should we use for login?
+- What routes should we use for login?
 User will login via /login route
 
-Where should the user be redirected after login?
+- Where should the user be redirected after login?
 User will be redirected to the / homepage.
 
-Will we allow OAuth authentication via a third party?
+- Will we allow OAuth authentication via a third party?
 Not yet -- maybe in a future story.
 
-What happens if the user doesn't exist yet?
+- What happens if the user doesn't exist yet?
 Display the message Invalid Username or Password.
 
-What happens if the user enters the wrong password?
+- What happens if the user enters the wrong password?
 Display the message Invalid Username or Password.
 
-Should this story include allowing a user to reset their password?
+- Should this story include allowing a user to reset their password?
 Not yet -- maybe in a future story
 
-Should logging in use session-based or use token-based authentication?
+- Should logging in use session-based or use token-based authentication?
 We will use session-based authentication for now.
 
 
