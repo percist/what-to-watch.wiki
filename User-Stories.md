@@ -71,7 +71,7 @@ What routes should we use for sign up?
 
 ### Acceptance Criteria
 
-1. **Given** that I'm a user who has not signed up yet and
+**Given** that I'm a user who has not signed up yet and
 
    - **When** I'm on the `/signup` route
    - **Then** there will be a signup form with an email, username, and password
@@ -91,7 +91,7 @@ What routes should we use for sign up?
    password and press Enter or press the "Sign Up" button
    - **Then** I will be redirected to the homepage at the `/` route.
 
-4. **Given** that I am a user that just signed up
+**Given** that I am a user that just signed up
    - **When** I refresh the homepage at the `/` route
    - **Then** I will still be logged in
 
