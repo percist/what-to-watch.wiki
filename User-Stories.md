@@ -149,6 +149,11 @@ given that I am a logged-in user,
 
 When a user first logs in what is their logged-in user homepage?
 
+- Their watchlist
+- Display 'Welcome Username'
+- Display movies they've rated
+
+
 
 
 
