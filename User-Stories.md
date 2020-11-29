@@ -74,12 +74,12 @@ What routes should we use for sign up?
 **Given** that I'm a user who has not signed up yet and
 
    - **When** I'm on the `/signup` route
-   - **Then** there will be a signup form with an email, username, and password
+      - **Then** there will be a signup form with an email, username, and password
      field and a "Sign Up" button to submit the form.
 
    - **When** I try to fill out the form with an email or username that already
    exists with a valid password and press Enter or press the "Sign Up" button
-   - **Then** at the top of the form, I will see a red message
+      - **Then** at the top of the form, I will see a red message
      `User with that email or username already exists.`
 
  **When** I try to fill out the form with a password shorter than 6 characters
