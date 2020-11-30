@@ -120,10 +120,12 @@ As a **logged-in user**, I want to edit the movies in my Watchlist so that I can
 **Given** that I am a logged-in user,
    - **When** I want to add a movie to my Watchlist from the `Movies` page
       - **Then** I click `Add to Watchlist` and select `Want to Watch` or `Have Watched`
+       -_Does the `Want to Watch` or `Have Watched` button appear on the `Movies` page with the `Add to Watchlist` button or is the user redirected to the `Watchlist` page where the movie has those two buttons? i.e. can a movie be added to the watchlist without specifying want or have watched_
    - **When** I want to change a movie's Watchlist status from `Want to Watch` to `Have Watched` 
       - **Then** I toggle the status and select `Have Watched`
    - **When** I want to remove a movie from my Watchlist entirely
       - **Then** I select `Remove from Watchlist` 
+       -_Does this remove any reviews a user has made of the movie_
 
 
 
@@ -135,6 +137,7 @@ As a **logged-in user** I want to leave a review for a movie that I have seen, s
 **Given** that I am a logged-in user,
    - **When** I want to add a text review to a movie I have seen
       - **Then** on that movie's page I click `Write a Review`
+       -_Is a user able to write a review for a movie without adding it to their watchlist?_
 
 
 ## Update a review
