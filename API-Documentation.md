@@ -1,1 +1,57 @@
 This will be our API Documentation
+
+Users--see examples
+Log In -A
+Sign Up -C
+Log Out -S
+Retrieve Single User -A
+
+Watchlists
+Add a Movie to a Watchlist -C
+Remove a Movie from a Watchlist -S
+Edit Watchlist Status -A
+Delete Movie from a Watchlist -C
+Retrieve all Movies on a Watchlist -S
+
+Movies
+Retrieve All Movies -A
+Retrieve a Single Movie -C
+
+Reviews
+Create a Review -S
+Edit a Review -A
+Delete a Review -C
+Retrieve all Reviews for Single Movie -S
+Retrieve all Reviews for Single User -A
+
+Objects
+
+Current User Object
+{
+  "id": 1,
+  "username": "zagreus",
+  "email": "zagreus@bluebird.com"
+}
+User Object
+{
+  "id": 1,
+  "username": "zagreus"
+}
+Success Message
+{
+  "message": "success"
+}
+Chirp Object
+{
+  "id": 41,
+  "body": "Hello World!",
+  "authorId": 1,
+  "createdAt": "2020-10-18T20:26:34.256Z",
+  "updatedAt": "2020-10-18T20:26:34.256Z",
+  "Author": {
+    "id": 1,
+    "username": "zagreus"
+  },
+  "numLikes": 24,
+  "liked": false
+}
