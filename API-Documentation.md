@@ -126,20 +126,6 @@ Returns a success message if successful, and returns an error otherwise.
 
 ### Retrieve all Movies on a Watchlist get/api/Watchlists/:id/movies
 
-### Remove a movie from a Watchlist
-
-Removes the specified movie from the users Watchlist 
-
-**DELETE /api/watchlist/:id/movies/:id**
-**Path Parameters**
-| **Parameter**  | **Type**  | **Description**          | **Notes**  |  
-|---             |       --- |               ---        |         ---|
-|       id       |    ID     | ID of the move to delete |  required  |   
-
-
-
-**Returns**
-Confirmation text that a movie has been deleted from the users Watchlist
 
 ***
 
