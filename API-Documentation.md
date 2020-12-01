@@ -113,25 +113,6 @@ Edits the status of the watchlist of a single user.
 
 ***
 
-### Delete Movie from a Watchlist -C
-
-**`DELETE /api/watchlists/:id`**
-
-**Path Parameters**
-| **Parameter**  | **Type**  | **Description**          | **Notes**  |  
-|---             |       --- |               ---        |         ---|
-|      `id` |    `ID`     | `id` of movie to delete |  required  | 
-
-**Body Parameters**
-
-**Returns**
-
-Returns a success message if successful, and returns an error otherwise.
-
-
-
-***
-
 ### Retrieve all Movies on a Watchlist
 **get/api/Watchlists/:id/movies**
 **Path Parameters**
