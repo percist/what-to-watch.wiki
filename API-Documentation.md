@@ -50,10 +50,10 @@ Returns a current user object if successful and sets an HTTP-only auth cookie, a
 ***
 
 ### Log Out 
-**Delete/api/session**
+
 Logs out the current user, requires authentication with a cookie
 
-**DELETE /api/session**
+**`DELETE /api/session`**
 
 **Returns**
 A success message and removes the HTTP-only auth cookie if successful, otherwise it returns an error. 
