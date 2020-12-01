@@ -29,15 +29,23 @@ Navigation bar, watchlist, review creation form, review edit form, review delete
 
 ### API Routes Used
 
+`DELETE /api/session`
+
 `GET /api/movies`
+
+`GET /api/movies/:id`
 
 `GET /api/watchlists`
 
-`PUT /api/watchlists/:id`
+`PUT /api/watchlists/:id/movies/:id`
 
 `DELETE /api/watchlists/:id`
 
+`GET /api/watchlists/:id/movies`
+
 `DELETE /api/watchlists/:id/movies/:id`
+
+`GET /api/users/:id/reviews`
 
 ***
 
