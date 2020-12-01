@@ -1,9 +1,31 @@
 This will be our API Documentation
 
-Users--see examples
+# Users
+--see examples
 Log In -A
-Sign Up -C
+
+***
+
+### Sign Up
+Creates a new user
+
+**`POST /api/users`**
+
+**Body Parameters**
+| **Parameter**  | **Type**  | **Description**          | **Notes**  |  
+|---             |       --- |               ---        |         ---|
+|       Username  |    string     | Desired `username`of the new user |  required  |  
+|       email     |    string     | Desired `email` of the new user |  required  |  
+|       password  |    string     | Desired `password` of the new user |  required  |  
+|       confirmPassword  |    string     | Repeated `password` of the new user |  required, same as `password`  |  
+
+**Returns**
+Returns a current user object if successful and sets an HTTP-only auth cookie, and returns an error otherwise.
+
+***
+
 log out - Delete/api/session
+
 
 Retrieve Single User -A
 
