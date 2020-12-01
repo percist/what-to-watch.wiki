@@ -12,7 +12,8 @@ Logs out the current user, requires authentication with a cookie
 
 **DELETE /api/session**
 
-Returns a success message and removes the HTTP-only auth cookie if successful, otherwise it returns an error. 
+**Returns**
+A success message and removes the HTTP-only auth cookie if successful, otherwise it returns an error. 
 
 
 Watchlists
@@ -20,7 +21,7 @@ Add a Movie to a Watchlist -C
 Remove a Movie from a Watchlist delete/api/watchlists/:id/movies/:id
 Edit Watchlist Status -A
 Delete Movie from a Watchlist -C
-Retrieve all Movies on a Watchlist -S
+Retrieve all Movies on a Watchlist get/api/Watchlists/:id/movies
 
 ### Remove a movie from a Watchlist
 
@@ -32,6 +33,9 @@ Removes the specified movie from the users Watchlist
 |---             |       --- |               ---        |         ---|
 |       id       |    ID     | ID of the move to delete |  required  |   
 
+### Retrieve all Movies on a Watchlist
+**get/api/Watchlists/:id/movies**
+**Returns**
 
 
 # Movies
