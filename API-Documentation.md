@@ -122,17 +122,18 @@ Edits the status of the watchlist of a single user.
 
 Returns a success message if successful, and returns an error otherwise.
 
-***
-
-### Retrieve all Movies on a Watchlist get/api/Watchlists/:id/movies
 
 
 ***
 
 ### Retrieve all Movies on a Watchlist
 **get/api/Watchlists/:id/movies**
+**Path Parameters**
+| **Parameter**  | **Type**  | **Description**          | **Notes**  |  
+|---             |       --- |               ---        |         ---|
+|      `id` |    `ID`     | `id` of Watchlist to view |  required  | 
 **Returns**
-A lexically ordered list of all the movie on the current users Watchlist
+A alphabetically ordered list of all the movie on the current users Watchlist
 
 ***
 
