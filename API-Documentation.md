@@ -7,10 +7,11 @@ log out - Delete/api/session
 
 Retrieve Single User -A
 
-# Log Out
+### Log Out
 Logs out the current user, requires authentication with a cookie
 
 **DELETE /api/session**
+
 Returns a success message and removes the HTTP-only auth cookie if successful, otherwise it returns an error. 
 
 
