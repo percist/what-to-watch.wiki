@@ -32,15 +32,7 @@ Returns a current user object if successful and sets an HTTP-only auth cookie, a
 
 ***
 
-### log out - Delete/api/session
-
-***
-
-### Retrieve Single User -A
-
-***
-
-### Log Out
+### Log Out - Delete/api/session
 Logs out the current user, requires authentication with a cookie
 
 **DELETE /api/session**
@@ -50,6 +42,9 @@ A success message and removes the HTTP-only auth cookie if successful, otherwise
 
 ***
 
+### Retrieve Single User -A
+
+***
 ## Watchlists
 
 ### Add a Movie to a Watchlist -C
