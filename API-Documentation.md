@@ -12,6 +12,23 @@ TODO
 
 ### Log In -A
 
+Logs in an existing user
+
+#### `POST /api/session`
+
+#### Body Parameters
+
+| Parameter    | Type     | Description                                  | Notes    |
+| :----------- | :------- | :------------------------------------------- | :------- |
+| `credential` | `string` | `username` or `email` of the user logging in | required |
+| `password`   | `string` | `password` of the user logging in            | required |
+
+#### Returns
+
+Returns a [current user object](#current-user-object) if successful and sets an
+HTTP-only auth cookie, and returns an error otherwise.
+
+
 ***
 
 ### Sign Up
