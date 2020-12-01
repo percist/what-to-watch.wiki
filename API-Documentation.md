@@ -22,10 +22,10 @@ Creates a new user
 **Body Parameters**
 | **Parameter**  | **Type**  | **Description**          | **Notes**  |  
 |---             |       --- |               ---        |         ---|
-|       Username  |    string     | Desired `username`of the new user |  required  |  
-|       email     |    string     | Desired `email` of the new user |  required  |  
-|       password  |    string     | Desired `password` of the new user |  required  |  
-|       confirmPassword  |    string     | Repeated `password` of the new user |  required, same as `password`  |  
+|       `username`  |    string     | Desired `username`of the new user |  required  |  
+|       `email`     |    string     | Desired `email` of the new user |  required  |  
+|       `password`  |    string     | Desired `password` of the new user |  required  |  
+|       `confirmPassword`  |    string     | Repeated `password` of the new user |  required, same as `password`  |  
 
 **Returns**
 Returns a current user object if successful and sets an HTTP-only auth cookie, and returns an error otherwise.
@@ -45,9 +45,24 @@ A success message and removes the HTTP-only auth cookie if successful, otherwise
 ### Retrieve Single User -A
 
 ***
+
 ## Watchlists
 
-### Add a Movie to a Watchlist -C
+### Add a Movie to a Watchlist - C
+
+Associates a movie with a watchlist of the current user
+
+**`PUT /api/watchlists/:id`**
+
+**Path Parameters**
+| **Parameter**  | **Type**  | **Description**          | **Notes**  |  
+|---             |       --- |               ---        |         ---|
+|      `id` |    `ID`     | `id` of movie to add |  required  |  
+|  `watchlist` |    `string`| `watchlist` to add |  required  |  
+
+**Returns**
+
+Returns an array of movies on the specified watchlist if successful, and returns an error otherwise.
 
 ***
 
@@ -60,6 +75,19 @@ A success message and removes the HTTP-only auth cookie if successful, otherwise
 ***
 
 ### Delete Movie from a Watchlist -C
+
+**`DELETE /api/watchlists/:id`**
+
+**Path Parameters**
+| **Parameter**  | **Type**  | **Description**          | **Notes**  |  
+|---             |       --- |               ---        |         ---|
+|      `id` |    `ID`     | `id` of movie to delete |  required  | 
+
+**Body Parameters**
+
+**Returns**
+
+Returns a success message if successful, and returns an error otherwise.
 
 ***
 
@@ -93,6 +121,18 @@ A lexically ordered list of all the movie on the current users Watchlist
 
 ### Retrieve a Single Movie -C
 
+**`GET /api/movies/:id`**
+
+**Path Parameters**
+
+| **Parameter**  | **Type**  | **Description**          | **Notes**  |  
+|---             |       --- |               ---        |         ---|
+|      `id` |    `ID`     | `id` of movie to delete |  required  | 
+
+**Returns**
+
+Returns a movie object if successful, and returns an error otherwise
+
 ***
 
 ### Retrieve All Movies -A
@@ -110,6 +150,14 @@ A lexically ordered list of all the movie on the current users Watchlist
 ***
 
 ### Delete a Review -C
+
+**`DELETE /api/movies/:id/review`**
+
+**Path Parameters**
+
+**Body Parameters**
+
+**Returns**
 
 ***
 
