@@ -43,6 +43,7 @@ A success message and removes the HTTP-only auth cookie if successful, otherwise
 ***
 
 ### Retrieve Single User -A
+GET api/users/:id 
 
 ***
 
@@ -71,6 +72,8 @@ Returns an array of movies on the specified watchlist if successful, and returns
 ***
 
 ### Edit Watchlist Status -A
+PATCH api/users/:id/watchlists/:id/edit 
+PATCH api/users/:id/watchlist/edit 
 
 ***
 
@@ -136,6 +139,7 @@ Returns a movie object if successful, and returns an error otherwise
 ***
 
 ### Retrieve All Movies -A
+GET api/movies
 
 ***
 
@@ -146,6 +150,7 @@ Returns a movie object if successful, and returns an error otherwise
 ***
 
 ### Edit a Review -A
+PATCH api/users/:id/reviews/:id/edit
 
 ***
 
@@ -172,6 +177,7 @@ Returns a success message if successful, and returns an error otherwise.
 ***
 
 ### Retrieve all Reviews for Single User -A
+GET api/users/:id/reviews
 
 **DELETE POST /api/movies/:id/reviews
 **Path Parameters**
