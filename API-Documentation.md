@@ -21,13 +21,12 @@ Edit Watchlist Status -A
 Delete Movie from a Watchlist -C
 Retrieve all Movies on a Watchlist -S
 
-# Remove a movie from a Watchlist
+### Remove a movie from a Watchlist
 
 Removes the specified movie from the users Watchlist 
 
-## **DELETE /api/watchlist/:id/movies/:id**
-
-## **Path Parameters**
+**DELETE /api/watchlist/:id/movies/:id**
+**Path Parameters**
 | **Parameter**  | **Type**  | **Description**          | **Notes**  |  
 |---             |       --- |               ---        |         ---|
 |       id       |    ID     | ID of the move to delete |  required  |   
