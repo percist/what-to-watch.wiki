@@ -16,10 +16,18 @@ Returns a success message and removes the HTTP-only auth cookie if successful, o
 
 Watchlists
 Add a Movie to a Watchlist -C
-Remove a Movie from a Watchlist -S
+Remove a Movie from a Watchlist delete/api/watchlists/:id/movies/:id
 Edit Watchlist Status -A
 Delete Movie from a Watchlist -C
 Retrieve all Movies on a Watchlist -S
+
+# Remove a movie from a watchlist
+
+Removes the specified movie from the users watchlist 
+
+**DELETE /api/watchlist/:id/movies/:id**
+
+Path Parameters
 
 Movies
 Retrieve All Movies -A
