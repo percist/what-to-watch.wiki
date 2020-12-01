@@ -65,13 +65,13 @@ Schema for PostgresQL using Sequelize ORM
 | column name       | data type   | details                        |
 |:------------------|:-----------:|:-------------------------------|
 | `id`              | integer     | not null, primary key          |
-| `genre`           | varchar(50) | not null                       |
+| `genre`           | varchar(50) | not null, unique               |
 | `createdAt`       | datetime    | not null                       |
 | `updatedAt`       | datetime    | not null                       |
 
 - Sequelize `hasMany` `Movies` association
 
-## `WatchMovies`
+## `WatchedMovies`
 
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
