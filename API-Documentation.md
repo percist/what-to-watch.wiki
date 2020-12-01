@@ -31,7 +31,7 @@ Removes the specified movie from the users watchlist
 | **Paramater**  | **Type**  | **Description**          | **Notes**  |  
 |---             |       --- |               ---        |         ---|
 |       id       |    ID     | ID of the move to delete |  required  |   
-|---             |       --- |               ---        |         ---|
+|                |           |                          |            |
 Movies
 Retrieve All Movies -A
 Retrieve a Single Movie -C
