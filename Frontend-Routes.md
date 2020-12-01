@@ -21,7 +21,7 @@ Sign Up page
 
 ***
 
-## /home
+## `/home`
 
 Authentication required to access features
 
@@ -49,7 +49,7 @@ Navigation bar, watchlist, review creation form, review edit form, review delete
 
 ***
 
-## /movies/:id
+## `/movies/:id`
 
 Authentication required to access
 
