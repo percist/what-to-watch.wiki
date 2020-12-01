@@ -88,8 +88,11 @@ Returns an array of movies on the specified watchlist if successful, and returns
 ***
 
 ### Remove a Movie from a Watchlist 
+
 Removes a movie from the users Watchlist
+
 **`delete/api/watchlists/:id/movies/:id`**
+
 **Path Parameters**
 | **Parameter**  | **Type**  | **Description**          | **Notes**  |  
 |---             |       --- |               ---        |         ---|
@@ -135,6 +138,7 @@ Returns a success message if successful, and returns an error otherwise.
 | **Parameter**  | **Type**  | **Description**          | **Notes**  |  
 |---             |       --- |               ---        |         ---|
 |      `id` |    `ID`     | `id` of Watchlist to view |  required  | 
+
 **Returns**
 A alphabetically ordered list of all the movie on the current users Watchlist
 
@@ -167,7 +171,15 @@ Retrieves all movies in the database.
 
 ## Reviews
 
-### Create a Review POST /api/movies/:id/reviews
+### Create a Review 
+
+**`POST /api/movies/:id/reviews`**
+
+| **Parameter**  | **Type**  | **Description**          | **Notes**  |  
+|---             |       --- |               ---        |         ---|
+|      `id` |    `ID`     | `id` of movie to review |  required  | 
+
+Returns a success message if the review posted successfully, otherwise returns an error. 
 
 ***
 
@@ -196,7 +208,17 @@ Returns a success message if successful, and returns an error otherwise.
 
 ***
 
-### Retrieve all Reviews for Single Movie GET /api/movies/:id/reviews
+### Retrieve all Reviews for Single Movie 
+
+**`GET /api/movies/:id/reviews`**
+
+| **Parameter**  | **Type**  | **Description**          | **Notes**  |  
+|---             |       --- |               ---        |         ---|
+|      `id` |    `ID`     | `id` of movie to look at the review for |  required  | 
+
+**Returns**
+
+an object of reviews, ordered by date descending. 
 
 ***
 
@@ -214,7 +236,7 @@ Retrieves all reviews from a single user.
 
 
 **Returns**
-Created review object if successful otherwise return an error
+Created review object if successful otherwise returns an error
 
 **DELETE GET /api/movies/:id/reviews
 **Path Parameters**
