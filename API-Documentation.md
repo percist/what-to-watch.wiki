@@ -33,21 +33,50 @@ Removes the specified movie from the users Watchlist
 |---             |       --- |               ---        |         ---|
 |       id       |    ID     | ID of the move to delete |  required  |   
 
+
+
+**Returns**
+Confirmation text that a movie has been deleted from the users Watchlist
+
 ### Retrieve all Movies on a Watchlist
 **get/api/Watchlists/:id/movies**
 **Returns**
+A lexically ordered list of all the movie on the current users Watchlist
 
 
 # Movies
-Retrieve All Movies -A
 Retrieve a Single Movie -C
+Retrieve All Movies -A
 
 Reviews
-Create a Review -S
+Create a Review POST /api/movies/:id/reviews
 Edit a Review -A
 Delete a Review -C
-Retrieve all Reviews for Single Movie -S
+Retrieve all Reviews for Single Movie GET /api/movies/:id/reviews
 Retrieve all Reviews for Single User -A
+
+**DELETE POST /api/movies/:id/reviews
+**Path Parameters**
+| **Parameter**  | **Type**  | **Description**          | **Notes**  |  
+|---             |       --- |               ---        |         ---|
+|       body      |    non-empty string    | message body of the chirp being created|  required  |   
+
+
+
+**Returns**
+Created review object if successful otherwise return an error
+
+**DELETE GET /api/movies/:id/reviews
+**Path Parameters**
+| **Parameter**  | **Type**  | **Description**          | **Notes**  |  
+|---             |       --- |               ---        |         ---|
+|       movie     |    string    |Movie to find review of|  required  |   
+
+
+
+**Returns**
+Created review object if successful otherwise return an error
+
 
 Objects
 
