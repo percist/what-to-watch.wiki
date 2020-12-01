@@ -1,8 +1,16 @@
-This will be our API Documentation
+The What to Watch API is organized around REST. Our API has predictable resource-oriented URLs, accepts JSON-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes and verbs.
 
-# Users
---see examples
-Log In -A
+API routes are not user-facing and should only be used by developers.
+
+Resources:
+
+TODO
+
+***
+
+## Users
+
+### Log In -A
 
 ***
 
@@ -24,10 +32,13 @@ Returns a current user object if successful and sets an HTTP-only auth cookie, a
 
 ***
 
-log out - Delete/api/session
+### log out - Delete/api/session
 
+***
 
-Retrieve Single User -A
+### Retrieve Single User -A
+
+***
 
 ### Log Out
 Logs out the current user, requires authentication with a cookie
@@ -37,13 +48,27 @@ Logs out the current user, requires authentication with a cookie
 **Returns**
 A success message and removes the HTTP-only auth cookie if successful, otherwise it returns an error. 
 
+***
 
-Watchlists
-Add a Movie to a Watchlist -C
-Remove a Movie from a Watchlist delete/api/watchlists/:id/movies/:id
-Edit Watchlist Status -A
-Delete Movie from a Watchlist -C
-Retrieve all Movies on a Watchlist get/api/Watchlists/:id/movies
+## Watchlists
+
+### Add a Movie to a Watchlist -C
+
+***
+
+### Remove a Movie from a Watchlist delete/api/watchlists/:id/movies/:id
+
+***
+
+### Edit Watchlist Status -A
+
+***
+
+### Delete Movie from a Watchlist -C
+
+***
+
+### Retrieve all Movies on a Watchlist get/api/Watchlists/:id/movies
 
 ### Remove a movie from a Watchlist
 
@@ -60,22 +85,44 @@ Removes the specified movie from the users Watchlist
 **Returns**
 Confirmation text that a movie has been deleted from the users Watchlist
 
+***
+
 ### Retrieve all Movies on a Watchlist
 **get/api/Watchlists/:id/movies**
 **Returns**
 A lexically ordered list of all the movie on the current users Watchlist
 
+***
 
-# Movies
-Retrieve a Single Movie -C
-Retrieve All Movies -A
+## Movies
 
-Reviews
-Create a Review POST /api/movies/:id/reviews
-Edit a Review -A
-Delete a Review -C
-Retrieve all Reviews for Single Movie GET /api/movies/:id/reviews
-Retrieve all Reviews for Single User -A
+### Retrieve a Single Movie -C
+
+***
+
+### Retrieve All Movies -A
+
+***
+
+## Reviews
+
+### Create a Review POST /api/movies/:id/reviews
+
+***
+
+### Edit a Review -A
+
+***
+
+### Delete a Review -C
+
+***
+
+### Retrieve all Reviews for Single Movie GET /api/movies/:id/reviews
+
+***
+
+### Retrieve all Reviews for Single User -A
 
 **DELETE POST /api/movies/:id/reviews
 **Path Parameters**
@@ -101,7 +148,7 @@ Created review object if successful otherwise return an error
 
 
 Objects
-
+```
 Current User Object
 {
   "id": 1,
@@ -131,3 +178,4 @@ Chirp Object
   "numLikes": 24,
   "liked": false
 }
+```
