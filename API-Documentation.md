@@ -155,9 +155,15 @@ Returns a movie object if successful, and returns an error otherwise
 
 **Path Parameters**
 
+| **Parameter**  | **Type**  | **Description**          | **Notes**  |  
+|---             |       --- |               ---        |         ---|
+|      `id` |    `ID`     | `id` of movie to delete |  required  | 
+
 **Body Parameters**
 
 **Returns**
+
+Returns a success message if successful, and returns an error otherwise.
 
 ***
 
