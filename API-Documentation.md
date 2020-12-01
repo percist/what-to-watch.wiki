@@ -78,7 +78,7 @@ Edits the status of the watchlist of a single user.
 
 **PATCH api/users/:id/watchlists/:id/edit**
 
-**PATCH api/users/:id/watchlist/edi **
+**PATCH api/users/:id/watchlist/edit**
 
 ***
 
