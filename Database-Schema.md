@@ -29,8 +29,8 @@ Schema for PostgresQL using Sequelize ORM
 
 - `genreId` references `Genres` table
 - Sequelize `belongsTo` `Genres` association
-- Sequelize `hasMany` `Reviews` association
-- Sequelize `belongsToMany` `Watchlists` through `WatchMovies` as `moviesListed` association
+- Sequelize `belongsTo` `Reviews` association
+- Sequelize `belongsToMany` `Watchlists` through `WatchedMovies`
   
 ## `Reviews`
 
