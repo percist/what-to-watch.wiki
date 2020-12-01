@@ -32,7 +32,9 @@ Removes the specified movie from the users watchlist
 |---             |       --- |               ---        |         ---|
 |       id       |    ID     | ID of the move to delete |  required  |   
 |                |           |                          |            |
-Movies
+
+
+# Movies
 Retrieve All Movies -A
 Retrieve a Single Movie -C
 
