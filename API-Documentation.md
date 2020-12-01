@@ -87,7 +87,9 @@ Returns an array of movies on the specified watchlist if successful, and returns
 
 ***
 
-### Remove a Movie from a Watchlist delete/api/watchlists/:id/movies/:id
+### Remove a Movie from a Watchlist 
+Removes a movie from the users Watchlist
+**`delete/api/watchlists/:id/movies/:id`**
 **Path Parameters**
 | **Parameter**  | **Type**  | **Description**          | **Notes**  |  
 |---             |       --- |               ---        |         ---|
