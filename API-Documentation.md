@@ -3,8 +3,16 @@ This will be our API Documentation
 Users--see examples
 Log In -A
 Sign Up -C
-Log Out -S
+log out - Delete/api/session
+
 Retrieve Single User -A
+
+# Log Out
+Logs out the current user, requires authentication with a cookie
+
+**DELETE /api/session**
+Returns a success message and removes the HTTP-only auth cookie if successful, otherwise it returns an error. 
+
 
 Watchlists
 Add a Movie to a Watchlist -C
