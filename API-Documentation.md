@@ -94,7 +94,7 @@ Returns an array of movies on the specified watchlist if successful, and returns
 |  `watchlist` |    `ID`| `Id` of Watchlist to delete from |  required  |  
 
 **Returns**
-Returns a text confirmation of what movie was deleted from the Watchlist
+Returns a message confirmation of which movie was deleted from the Watchlist
 
 ***
 
