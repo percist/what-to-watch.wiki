@@ -1,10 +1,10 @@
-## `GET /login`
+## `GET users/login`
 
 * Renders login.pug template containing login form
 * form action: `/login`
 * form method: `POST`
 
-## `GET /register`
+## `GET users/register`
 
 * Renders register.pug template containing registration form
 * form action: `/users`
