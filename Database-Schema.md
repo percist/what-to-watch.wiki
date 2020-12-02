@@ -23,13 +23,14 @@ Schema for PostgresQL using Sequelize ORM
 | `id`                 | integer      | not null, primary key          |
 | `title`              | varchar(255) | not null                       |
 | `genreId`            | integer      | not null, foreign key          |
+| `watchStatus`        | varchar(20)  |                                |
 | `moviePoster`        | string       |                                |
 | `createdAt`          | datetime     | not null                       |
 | `updatedAt`          | datetime     | not null                       |
 
 - `genreId` references `Genres` table
 - Sequelize `belongsTo` `Genres` association
-- Sequelize `belongsTo` `Reviews` association
+- Sequelize `hasMany` `Reviews` association
 - Sequelize `belongsToMany` `Watchlists` through `WatchedMovies`
   
 ## `Reviews`
@@ -38,7 +39,7 @@ Schema for PostgresQL using Sequelize ORM
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `stars`           | integer   | not null                       |
-| `review`          | string    | not null                       |
+| `review`          | text      | not null                       |
 | `userId`          | integer   | not null, foreign key          |
 | `movieId`         | integer   | not null, foreign key          |
 | `createdAt`       | datetime  | not null                       |
@@ -65,7 +66,7 @@ Schema for PostgresQL using Sequelize ORM
 | column name       | data type   | details                        |
 |:------------------|:-----------:|:-------------------------------|
 | `id`              | integer     | not null, primary key          |
-| `genre`           | varchar(50) | not null, unique               |
+| `name`            | varchar(50) | not null, unique               |
 | `createdAt`       | datetime    | not null                       |
 | `updatedAt`       | datetime    | not null                       |
 
@@ -81,7 +82,4 @@ Schema for PostgresQL using Sequelize ORM
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
-- `watchlistId` references `Watchlists` table
-- `movieId` references `Movies` table
-- Sequelize `belongsTo` `Watchlists` association
-- Sequelize `belongsTo` `Movies` association
+-join table connecting `Watchlists` to `Movies`
