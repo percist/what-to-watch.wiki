@@ -17,7 +17,11 @@
 
 ## `GET /`
 * Renders index.pug
-* template variables needed: user (current user), posts (array of movies from watchlist)
+* template variables needed: user (current user)
+
+***
+
+posts (array of movies from watchlist)
 
 ## `GET /reviews/new`
 * Renders new-review.pug template containing form to create a new review
