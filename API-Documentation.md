@@ -262,4 +262,14 @@ Chirp Object
   "numLikes": 24,
   "liked": false
 }
+
+Movie Object
+{
+  "id": 550,
+  "title": "Fight Club",
+  genres: [{id:18, name: 'drama'}]
+  "overview": text description
+  poster_path: "/.....jpg"
+  release_date: "1999-10-15"
+runtime: 139
 ```
