@@ -1,3 +1,11 @@
+## `GET /`
+
+* Renders index.pug template containing landing page, login button, register button
+
+## `GET users/`
+
+* Renders index.pug template containing landing page, login button, register button
+
 ## `GET users/login`
 
 * Renders login.pug template containing login form
@@ -10,14 +18,10 @@
 * form action: `/users`
 * form method: `POST`
 
-## `POST /users`
+## `POST users/register`
 * creates a new user
 * logs user in
-* redirects to `"/"`
-
-## `GET /`
-* Renders index.pug
-* template variables needed: user (current user)
+* redirects to `"/users"`
 
 ***
 
@@ -30,7 +34,7 @@ posts (array of movies from watchlist)
 
 ## `POST /reviews`
 * creates a new review
-* redirects to `movies/movieId` (movieId is foreign key associated with id of newly created review)
+* redirects to `movies/:id` (:id = movieId, the foreign key associated with id of newly created review)
 
 ## `GET /movies/:id`
 * render movies.pug
