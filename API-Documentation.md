@@ -242,25 +242,13 @@ Current User Object
 User Object
 {
   "id": 1,
+  "firstName": "John",
+  "lastName": "Johne",
   "username": "zagreus"
 }
 Success Message
 {
   "message": "success"
-}
-Chirp Object
-{
-  "id": 41,
-  "body": "Hello World!",
-  "authorId": 1,
-  "createdAt": "2020-10-18T20:26:34.256Z",
-  "updatedAt": "2020-10-18T20:26:34.256Z",
-  "Author": {
-    "id": 1,
-    "username": "zagreus"
-  },
-  "numLikes": 24,
-  "liked": false
 }
 
 Movie Object
