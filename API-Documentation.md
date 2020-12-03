@@ -268,4 +268,11 @@ Movie Object
   "createdAt": "2020-10-18T20:26:34.256Z",
   "updatedAt": "2020-10-18T20:26:34.256Z",
 }
+
+title
+poster
+releaseDate
+runtime
+genres
+overview
 ```
