@@ -12,8 +12,11 @@
 * form action: `/login`
 * form method: `POST`
 
-## `GET users/register`
+## `POST users/login`
+* logs in user
+* redirects to `/users`
 
+## `GET users/register`
 * Renders register.pug template containing registration form
 * form action: `/users`
 * form method: `POST`
@@ -21,7 +24,11 @@
 ## `POST users/register`
 * creates a new user
 * logs user in
-* redirects to `"/users"`
+* redirects to `/users`
+
+## `POST users/logout`
+* logs user out
+* redirects to `/`
 
 ***
 
