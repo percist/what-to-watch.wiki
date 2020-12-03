@@ -2,34 +2,6 @@
 
 As a **user**, I want to be able to login to the website via a form, so that I can access my private information.
 
-## Questions for Developing Acceptance Criteria
-
-- Will the user enter a username or an email address to login?
- User will login via email and password
-
-- What routes should we use for login?
-User will login via /login route
-
-- Where should the user be redirected after login?
-User will be redirected to the / homepage.
-
-- Will we allow OAuth authentication via a third party?
-Not yet -- maybe in a future story.
-
-- What happens if the user doesn't exist yet?
-Display the message Invalid Username or Password.
-
-- What happens if the user enters the wrong password?
-Display the message Invalid Username or Password.
-
-- Should this story include allowing a user to reset their password?
-Not yet -- maybe in a future story
-
-- Should logging in use session-based or use token-based authentication?
-We will use session-based authentication for now.
-
-
-## Acceptance criteria
 1. Given that I'm a logged-out user and
 
 When I'm on the /login route
@@ -54,22 +26,8 @@ When I try to navigate to the homepage at the / route
 Then I will be redirected to the /login route
 
 
-User Story 2: Sign Up
+# Sign Up
 As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access this awesome website.
-
-Questions for Developing Acceptance Criteria
-How long should the user session last?
-What information are we collecting from the user?
-What does the UX like? What does the form look like? How simple is it?
-Where should the user be redirected after signup?
-What happens if the user has signed up previously? (what makes a user unique?)
-What are the password requirements?
-What happens if the user's password isn't strong enough?
-Are we allowing sign up via OAuth?
-Do we need a confirmation email?
-What routes should we use for sign up?
-
-### Acceptance Criteria
 
 **Given** that I'm a user who has not signed up yet and
 
@@ -107,10 +65,13 @@ As a **logged-in user**, I want to add movies to my watchlist so that I can reme
 
 **Given** that I am a logged-in user,
 
-- Add movies to my watchlist so that I can remember what I want to watch or what I have already watched.
-- **When** I want to view my have-watched and want-to-watch watchlists, 
-   - **then** I will click on the Watchlist links in a navbar/sidebar
+- **When** I want to view my Watched watchlist, 
+   - **then** I will click on the "Watched" link on my sidebar
+      - this will render my Watched watchlist in a table (sidebar still visible) 
 
+- **When** I want to view my Want to Watch watchlist,
+   - **then** I will click on the Want to Watch link on my sidebar
+      - this will render my Want to Watch watchlist in a table (sidebar still visible)
 
 
 ## Edit our Watchlist
@@ -118,7 +79,7 @@ As a **logged-in user**, I want to edit the movies in my Watchlist so that I can
 - Edit the movies in my Watchlist so that I can remove, or change the status of a movie in my Watchlist so that the Watchlist is adaptable and feels responsive. 
 
 **Given** that I am a logged-in user,
-   - **When** I want to add a movie to my Watchlist from the `Movies` page
+   - **When** I want to add a movie to my Watchlist
       - **Then** I click `Add to Watchlist` and select `Want to Watch` or `Have Watched`
        -_Does the `Want to Watch` or `Have Watched` button appear on the `Movies` page with the `Add to Watchlist` button or is the user redirected to the `Watchlist` page where the movie has those two buttons? i.e. can a movie be added to the watchlist without specifying want or have watched_
    - **When** I want to change a movie's Watchlist status from `Want to Watch` to `Have Watched` 
@@ -177,16 +138,6 @@ When a user first logs in what is their logged-in user homepage?
 - Their watchlist
 - Display 'Welcome Username'
 - Display movies they've rated
-
-
-
-
-
-
-
-
-
-
 
 
 
